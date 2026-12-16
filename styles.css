@@ -6,6 +6,11 @@ body, html {
     font-family: "Times New Roman", Times, Serif;
 }
 
+.logsphotostall{
+    width: 50%;
+
+}
+
 #pagebody{
     overflow: scroll;
 }
